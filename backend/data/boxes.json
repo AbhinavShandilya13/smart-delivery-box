@@ -1,0 +1,17 @@
+[
+  {
+    "box_id": "BOX_1",
+    "size": "small",
+    "status": "available"
+  },
+  {
+    "box_id": "BOX_2",
+    "size": "medium",
+    "status": "available"
+  },
+  {
+    "box_id": "BOX_3",
+    "size": "large",
+    "status": "available"
+  }
+]
