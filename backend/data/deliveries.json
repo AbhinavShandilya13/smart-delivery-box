@@ -1,34 +1,13 @@
 [
   {
-    "delivery_id": "DEL_1778513226938",
-    "user_id": "USER_1",
-    "expected_time": "6 PM",
-    "package_size": "medium",
-    "status": "pending"
-  },
-  {
-    "delivery_id": "DEL_1778513363255",
-    "user_id": "USER_1",
-    "expected_time": "6 PM",
+    "delivery_id": "DEL_1778605952674",
+    "user_id": "abhinavshandilya13@gmail.com",
+    "expected_time": "2026-05-13T10:45",
     "package_size": "medium",
     "allocated_box": "BOX_2",
-    "status": "retrieved"
-  },
-  {
-    "delivery_id": "DEL_1778514916025",
-    "user_id": "567",
-    "expected_time": "6pm",
-    "package_size": "small",
-    "allocated_box": "BOX_1",
-    "status": "retrieved"
-  },
-  {
-    "delivery_id": "DEL_1778519478769",
-    "user_id": "USER_101",
-    "expected_time": "6 PM",
-    "package_size": "medium",
-    "allocated_box": "BOX_2",
-    "access_code": 2277,
-    "status": "retrieved"
+    "delivery_company": "amazon",
+    "delivery_phone": "8534069890",
+    "access_code": 5775,
+    "status": "box_allocated"
   }
 ]
